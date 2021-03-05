@@ -65,6 +65,7 @@ filters:
      filtering_string:
        bfs_numeric_operator: '<='
        bfs_numeric_number: '4.99'
+   - ...
 ```
 
 Each ***filters*** entry is made up by the following fields:
@@ -84,3 +85,11 @@ Each ***filters*** entry is made up by the following fields:
       - **-** 
       - **/**
       - **|** 
+- **filtering_string** : _FilteringString_
+   - _FilteringString_ will have one of the following sets of associative key/value pairs:
+      - **bfs_numeric** :
+      - **bfs_string** :
+      - **tfs_numeric** : 
+      - **tfs_string** :  
+
+Keep in mind, a column/field in the tab-delimited file can only be subject to a single filter.

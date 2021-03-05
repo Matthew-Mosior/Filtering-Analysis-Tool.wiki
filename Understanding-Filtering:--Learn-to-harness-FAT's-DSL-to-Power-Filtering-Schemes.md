@@ -66,3 +66,5 @@ filters:
        bfs_numeric_operator: '<='
        bfs_numeric_number: '4.99'
 ```
+
+Each ***filters*** entry is made up by the following fields:

@@ -103,7 +103,29 @@ Each ***filters*** entry is made up by the following fields:
          - **==**
          - **>=** 
          - **<=**
-      - **tfs_string** : 
-      - **tfs_numeric** :  
+      - **tfs_string** : This type of filtering string should be used for string-based comparisons:
+         - **==**
+         - **/=**
+         - **=~** 
+      - **tfs_numeric** : This type of filtering string should be used for arithmetic comparisons:
+         - **==**
+         - **>=** 
+         - **<=**
+
+The only difference between a _bfs_ and _tfs_ **filtering_string** is that _bfs_ is used to denote a **binary filtering string** and _tfs_ is used to denote a **trinary filtering string**.<br/><br/>
+
+The **filtering string** should correspond to the **filtering_type**<br/><br/>
+
+Example:<br/><br/>
+
+```
+- filtering_type: 'BINARY'
+  ...
+  ...
+  ...
+  filtering_string:
+       bfs_numeric_operator: '>='
+       bfs_numeric_number: '5'
+```
 
 Keep in mind, a column/field in the tab-delimited file _can only be subject to single filter_.

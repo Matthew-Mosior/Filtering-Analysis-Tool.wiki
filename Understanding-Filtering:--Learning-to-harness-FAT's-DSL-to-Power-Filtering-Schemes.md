@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 **Filtering Analysis Tool (FAT)** uses a DSL to define the filtering scheme to apply to the input tab-delimited (tsv) file.<br/><br/>
 
@@ -40,3 +40,5 @@ Data in the following structures are supported by the DSL:
 - **x**   : This structure should be used for one-piece data (2.241 or missense)
 
 Other structures can be added and supported, please create an issue for this request. 
+
+## Defining Filtering Schemes in the Configuration YAML

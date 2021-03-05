@@ -87,9 +87,15 @@ Each ***filters*** entry is made up by the following fields:
       - **|** 
 - **filtering_string** : _FilteringString_
    - _FilteringString_ will have one of the following sets of associative key/value pairs:
-      - **bfs_numeric** :
-      - **bfs_string** :
-      - **tfs_numeric** : 
-      - **tfs_string** :  
+      - **bfs_string** : This type of filtering string should be used for string-based comparisons:
+         - **==**
+         - **/=**
+         - **=~**
+      - **bfs_numeric** : This type of filtering string should be used for arithmetic comparisons:
+         - **==**
+         - **>=** 
+         - **<=**
+      - **tfs_string** : 
+      - **tfs_numeric** :  
 
-Keep in mind, a column/field in the tab-delimited file can only be subject to a single filter.
+Keep in mind, a column/field in the tab-delimited file _can only be subject to single filter_.

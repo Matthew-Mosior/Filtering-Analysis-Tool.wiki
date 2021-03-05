@@ -68,3 +68,15 @@ filters:
 ```
 
 Each ***filters*** entry is made up by the following fields:
+- **filtering_type** : _BINARY_ or _TRINARY_
+   - _BINARY_ filters will be used when calculating the overall filtering status of the each row, _TRINARY_ filters do not.
+   - _BINARY_ filters are pass/fail, _TRINARY_ filters are split into three categories.
+   - _BINARY_ filters are encoded (by default) such that passing values are output as green background colored cells, and failing values are output as red background cells (colors can be changed).
+- **filtering_column** : _ColumnName_
+   - _ColumnName_ must be the name of a column/field that **exists** within the input tab-delimited file.
+- **filtering_column_type** : _ColumnType_
+   - _ColumnType_ must be one of the following:
+      - **x**
+      - **x,y**
+- **filtering_operator** : _FilteringOperator_
+   - _FilteringOperator_ 

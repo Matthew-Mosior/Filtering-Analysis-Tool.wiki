@@ -65,6 +65,14 @@ filters:
      filtering_string:
        bfs_numeric_operator: '<='
        bfs_numeric_number: '4.99'
+   - filtering_type: 'BINARY'
+     filtering_column: 'Capture_Val_Status'
+     filtering_column_type: 'x'
+     filtering_operator: '|'
+     filtering_string:
+       bfs_string_operator: '=='
+       bfs_string_literal:
+         - 'PASS'
    - ...
 ```
 

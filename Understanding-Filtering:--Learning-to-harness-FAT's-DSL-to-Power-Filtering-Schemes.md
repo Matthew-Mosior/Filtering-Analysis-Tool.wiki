@@ -29,7 +29,7 @@ The following relational operators are supported by the DSL:
 
 Strict less than and greater than operators are slated to be added in the next release.
 
-## Supported types of Data
+## Supported Types of Data
 
 Data in the following structures are supported by the DSL:
 
@@ -39,3 +39,4 @@ Data in the following structures are supported by the DSL:
 - **_,y** : This structure should be used for two-piece data, but will ignore the first element. (i.e. 32,54 -> 54)
 - **x**   : This structure should be used for one-piece data (2.241 or missense)
 
+Other structures can be added and supported, please create an issue for this request. 

@@ -43,7 +43,7 @@ Other structures can be added and supported, please create an issue for this req
 
 ## Defining Filtering Schemes in the Configuration YAML
 
-The configuration YAML is allows for a modular and extensible way to power the filtering schemes and customization of the resultant XLSX file.
+The configuration YAML allows for a modular and extensible way to power the filtering schemes and customization of the resultant XLSX file.
 
 The filtering schemes are defined using the **filters** associative array.
 

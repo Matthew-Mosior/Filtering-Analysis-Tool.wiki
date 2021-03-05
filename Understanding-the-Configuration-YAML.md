@@ -1,6 +1,6 @@
 # Introduction
 
-The steepest learning curve to utilizing **Filtering Analysis Tool (FAT)** understanding how to create and format the configuration YAML based on the desired filtering scheme.
+The steepest learning curve to utilizing **Filtering Analysis Tool (FAT)** is understanding how to turn a desired filtering scheme into a corresponding configuration YAML.
 
 Below is a fully-functional configuration YAML:
 

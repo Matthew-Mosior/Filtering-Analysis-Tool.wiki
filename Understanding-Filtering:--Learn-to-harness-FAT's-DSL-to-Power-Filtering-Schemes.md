@@ -114,7 +114,7 @@ Each ***filters*** entry is made up by the following fields:
 
 The only difference between a _bfs_ and _tfs_ **filtering_string** is that _bfs_ is used to denote a **binary filtering string** and _tfs_ is used to denote a **trinary filtering string**.<br/><br/>
 
-The **filtering string** should correspond to the **filtering_type**<br/><br/>
+The **filtering string** needs to correspond to the **filtering_type**<br/><br/>
 
 Example:<br/><br/>
 

@@ -79,4 +79,8 @@ Each ***filters*** entry is made up by the following fields:
       - **x**
       - **x,y**
 - **filtering_operator** : _FilteringOperator_
-   - _FilteringOperator_ 
+   - _FilteringOperator_ must be one of the following:
+      - **+**
+      - **-** 
+      - **/**
+      - **|** 

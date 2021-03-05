@@ -1,1 +1,31 @@
 ## Introduction
+
+**Filtering Analysis Tool (FAT)** uses a DSL to define the filtering scheme to apply to the input tab-delimited (tsv) file.<br/><br/>
+
+## Operations
+
+The DSL **FAT** uses to apply filtering is made up of several operators.
+
+### Arithmetic Operators
+
+The following arithmetic operators are supported by the DSL:
+
+- **+** : Addition
+- **-** : Subtraction
+- **/** : Division
+- **|** : Null (do nothing)
+
+A multiplication operator is slated to be added in the next release.
+
+### Relational Operators
+
+The following relational operators are supported by the DSL:
+
+- **>=** : Greater than or equal to 
+- **<=** : Less than or equal to
+- **==** : Equal to
+- **/=** : Not equal to
+- **=~** : Regex
+
+Strict less than and greater than operators are slated to be added in the next release.
+

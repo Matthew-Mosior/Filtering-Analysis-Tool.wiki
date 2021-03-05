@@ -1,6 +1,6 @@
 # Introduction
 
-**Filtering Analysis Tool (FAT)** uses a DSL to define the filtering scheme to apply to the input tab-delimited (tsv) file.<br/><br/>
+**Filtering Analysis Tool (FAT)** uses a DSL to define, process, and apply the filtering scheme to the input tab-delimited (tsv) file.<br/><br/>
 
 ## Operations
 

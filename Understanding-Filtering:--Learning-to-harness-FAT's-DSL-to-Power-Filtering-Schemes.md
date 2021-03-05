@@ -38,3 +38,4 @@ Data in the following structures are supported by the DSL:
 - **x,_** : This structure should be used for two-piece data, but will ignore the second element. (i.e. 32,54 -> 32)
 - **_,y** : This structure should be used for two-piece data, but will ignore the first element. (i.e. 32,54 -> 54)
 - **x**   : This structure should be used for one-piece data (2.241 or missense)
+

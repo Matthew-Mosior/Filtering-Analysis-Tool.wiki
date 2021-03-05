@@ -42,3 +42,27 @@ Data in the following structures are supported by the DSL:
 Other structures can be added and supported, please create an issue for this request. 
 
 ## Defining Filtering Schemes in the Configuration YAML
+
+The configuration YAML is allows for a modular and extensible way to power the filtering schemes and customization of the resultant XLSX file.
+
+The filtering schemes are defined using the **filters** associative array.
+
+For example,
+
+```
+filters:
+   - filtering_type: 'BINARY'
+     filtering_column: 'tumor_exome_day0_var_count'
+     filtering_column_type: 'x'
+     filtering_operator: '|'
+     filtering_string:
+       bfs_numeric_operator: '>='
+       bfs_numeric_number: '5'
+   - filtering_type: 'BINARY'
+     filtering_column: 'normal_exome_day0_VAF'
+     filtering_column_type: 'x'
+     filtering_operator: '|'
+     filtering_string:
+       bfs_numeric_operator: '<='
+       bfs_numeric_number: '4.99'
+```

@@ -4,7 +4,7 @@
 
 ## Operations
 
-The DSL **FAT** uses to apply filtering is made up of several operators.
+The DSL **FAT** uses to apply filtering encompasses several built-in operators.
 
 ### Arithmetic Operators
 
